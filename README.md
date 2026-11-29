@@ -150,13 +150,6 @@ implementation.
   Graph (Adjacency List and Matrix)   Represent city locations and
                                       weighted road connections.
   -----------------------------------------------------------------------
-
-> **Implementation note:** Update this section if the final code uses a
-> different linked-list variant or a different arrangement of
-> structures. The project specification permits linked lists to be
-> applied to delivery history, adjacency lists, or driver-record
-> management.
-
 ## Algorithms
 
   -----------------------------------------------------------------------
