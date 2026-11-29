@@ -115,11 +115,6 @@ implementation.
 
 ## Data Structures
 
-The project specification requires the following structures to be
-implemented by the students rather than replaced by equivalent STL
-containers.
-
-  -----------------------------------------------------------------------
   Data structure                      Role in NexRoute
   ----------------------------------- -----------------------------------
   Dynamic records and pointers        Manage customer, parcel, node,
