@@ -311,7 +311,7 @@ assessed data structures. STL containers such as `vector`, `list`,
 Clone the repository:
 
 ``` bash
-git clone https://github.com/<>/NexRoute.git
+git clone https://github.com/MTN126/NexRoute.git
 cd NexRoute
 ```
 
