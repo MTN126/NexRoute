@@ -1,0 +1,15 @@
+TRK001|CUS001|Warehouse|City_Center|2.5
+TRK002|CUS001|Warehouse|Airport|1.2
+TRK003|CUS002|Warehouse|Hospital|4.0
+TRK004|CUS002|Warehouse|Railway_Station|0.8
+TRK005|CUS003|Warehouse|Industrial_Area|3.3
+TRK006|CUS003|Warehouse|University|1.9
+TRK007|CUS004|Warehouse|Residential_Area|5.2
+TRK008|CUS004|Warehouse|Airport|2.0
+TRK009|CUS005|Industrial_Area|Hospital|0.5
+TRK010|CUS005|Warehouse|Railway_Station|6.1
+TRK011|CUS001|Warehouse|University|1.4
+TRK012|CUS002|Warehouse|Residential_Area|2.8
+TRK013|CUS003|Railway_Station|City_Center|3.7
+TRK014|CUS004|Warehouse|Hospital|0.9
+TRK015|CUS005|Airport|Warehouse|4.4TRK222|CUS373|Lahore|Karachi|5.3

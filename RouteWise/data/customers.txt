@@ -1,0 +1,6 @@
+CUS001|Ali Khan|03001234567|House 5, Lahore
+CUS002|Sara Ahmed|03111234567|Block B, Karachi
+CUS003|Usman Raza|03211234567|Street 7, Peshawar
+CUS004|Hina Malik|03331234567|Sector F-8, Islamabad
+CUS005|Bilal Shah|03451234567|Model Town, MultanCUS737|Hamad Rehan|+332883322|Ware House, 8
+CUS373|Muhammad Ghulam Abbas|+9272678673|Lahore, SKANS

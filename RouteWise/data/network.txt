@@ -1,0 +1,14 @@
+Warehouse Industrial_Area 4
+Warehouse Railway_Station 7
+Warehouse City_Center 11
+Industrial_Area Railway_Station 5
+Industrial_Area Airport 14
+Railway_Station City_Center 3
+Railway_Station Airport 12
+City_Center University 6
+City_Center Hospital 5
+University Hospital 4
+University Residential_Area 7
+Hospital Residential_Area 6
+Hospital Airport 11
+Residential_Area Airport 10
