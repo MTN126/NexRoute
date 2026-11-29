@@ -270,27 +270,45 @@ representation, and hash-table load factor.
 ## Project Structure
 
 ``` text
-NexRoute/
+RouteWise/
+├── include/
+│   ├── Models.h          
+│   ├── LinkedList.h      
+│   ├── Queue.h           
+│   ├── Stack.h           
+│   ├── Heap.h            
+│   ├── BST.h             
+│   ├── AVL.h             
+│   ├── RouteWise.h       
+│   ├── HashTable.h       
+│   └── Graph.h           
 ├── src/
 │   ├── main.cpp
-│   ├── Customer/
-│   ├── Parcel/
-│   ├── LinkedList/
-│   ├── Stack/
-│   ├── Queue/
-│   ├── BST/
-│   ├── AVL/
-│   ├── Heap/
-│   ├── HashTable/
-│   └── Graph/
+│   ├── Models.cpp
+│   ├── LinkedList.cpp
+│   ├── Queue.cpp
+│   ├── Stack.cpp
+│   ├── Heap.cpp
+│   ├── BST.cpp
+│   ├── AVL.cpp
+│   ├── RouteWise.cpp
+│   ├── HashTable.cpp
+│   └── Graph.cpp
 ├── data/
-│   └── sample-data.txt
+│   ├── customers.txt
+│   ├── parcels.txt
+│   └── network.txt
 ├── screenshots/
+│   ├── customer-registration.png
 │   ├── parcel-registration.png
 │   ├── priority-dispatch.png
 │   ├── parcel-tracking.png
-│   └── route-optimization.png
-├── README.md
+│   ├── undo-operation.png
+│   ├── graph-traversal.png
+│   ├── shortest-route.png
+│   ├── minimum-spanning-tree.png
+│   └── bst-avl-comparison.png
+└── README.md
 └── .gitignore
 ```
 
